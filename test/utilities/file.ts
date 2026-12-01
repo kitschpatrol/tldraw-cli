@@ -38,7 +38,7 @@ async function expectBitmapToMatchSnapshot(filePath: string): Promise<void> {
  *   the matching `<style>` rules are already removed above.
  */
 function cleanSvg(svgContent: string): string {
-	const dom = cheerio.load(svgContent, { xmlMode: true })
+	const dom = cheerio.load(svgContent, { xml: true })
 
 	// Remove <style> elements
 	dom('style').remove()
@@ -209,7 +209,7 @@ export function expectFileToBeStructurallyValid(filePath: string, extension: str
 		}
 
 		case 'svg': {
-			const dom = cheerio.load(content, { xmlMode: true })
+			const dom = cheerio.load(content, { xml: true })
 			const svg = dom('svg')
 			expect(svg.length).toBe(1)
 			expect(svg.attr('viewBox')).toBeDefined()
@@ -271,6 +271,6 @@ export async function expectFileToBeValid(filePath: string, extension: string): 
  */
 export function getStyleElementCount(filePath: string): number {
 	const svg = readFileSync(filePath, { encoding: 'utf8' })
-	const dom = cheerio.load(svg, { xmlMode: true })
+	const dom = cheerio.load(svg, { xml: true })
 	return dom('style').length
 }

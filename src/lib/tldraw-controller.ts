@@ -505,7 +505,7 @@ export default class TldrawController {
 
 	// Helpers
 	private stripStyleElement(svg: string): string {
-		const dom = cheerio.load(svg, { xmlMode: true })
+		const dom = cheerio.load(svg, { xml: true })
 		dom('style').remove()
 		return dom.xml()
 	}
@@ -523,8 +523,7 @@ export default class TldrawController {
 			const validSketch = sketch.filter(
 				(page, pageIndex) =>
 					pages === undefined ||
-					(typeof pages === 'boolean' && !pages && pageIndex === 0) ||
-					(typeof pages === 'boolean' && pages) ||
+					(typeof pages === 'boolean' && ((!pages && pageIndex === 0) || pages)) ||
 					(Array.isArray(pages) &&
 						pages.some((p) =>
 							typeof p === 'number'
