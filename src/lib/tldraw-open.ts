@@ -26,6 +26,9 @@ export type TldrawOpenResult = {
  * Opens a tldraw file or URL in a browser.
  */
 export async function tldrawOpen(
+	// The optional positional path is part of the published `tldrawOpen()` API;
+	// moving it into the options object would break existing callers.
+	// eslint-disable-next-line unicorn/prefer-options-parameter
 	tldrPathOrUrl?: string,
 	options?: Partial<TldrawOpenOptions>,
 ): Promise<TldrawOpenResult> {

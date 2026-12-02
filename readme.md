@@ -114,10 +114,10 @@ Usage:
 tldraw <command>
 ```
 
-| Command  | Argument            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| -------- | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `export` | `<files-or-urls..>` | Export a local tldraw ".tldr" file or a tldraw\.com URL to an svg, png, or tldr file. Prints the absolute path(s) to the exported image(s) to stdout.                                                                                                                                                                                                                                                                                                                                                                                        |
-| `open`   | `[files-or-urls..]` | Open a tldraw `.tldr` file or tldraw\.com URL in your default browser with either the official tldraw\.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw\.com. This process does not exit until the browser is closed. Warning: Passing a local .tldr file without the `--local` option will upload and share the sketch on tldraw\.com. |
+| Command  | Argument            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| -------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `export` | `<files-or-urls..>` | Export a local tldraw ".tldr" file or a tldraw.com URL to an svg, png, or tldr file. Prints the absolute path(s) to the exported image(s) to stdout.                                                                                                                                                                                                                                                                                                                                                                                     |
+| `open`   | `[files-or-urls..]` | Open a tldraw `.tldr` file or tldraw.com URL in your default browser with either the official tldraw.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw.com. This process does not exit until the browser is closed. Warning: Passing a local .tldr file without the `--local` option will upload and share the sketch on tldraw.com. |
 
 | Option              | Description         | Type      |
 | ------------------- | ------------------- | --------- |
@@ -128,7 +128,7 @@ _See the sections below for more information on each subcommand._
 
 ##### Subcommand: `tldraw export`
 
-Export a local tldraw ".tldr" file or a tldraw\.com URL to an svg, png, or tldr file. Prints the absolute path(s) to the exported image(s) to stdout.
+Export a local tldraw ".tldr" file or a tldraw.com URL to an svg, png, or tldr file. Prints the absolute path(s) to the exported image(s) to stdout.
 
 Usage:
 
@@ -136,9 +136,9 @@ Usage:
 tldraw export <files-or-urls..>
 ```
 
-| Positional Argument | Description                                                                                                                                                                                                                                                                     | Type    |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
-| `files-or-urls`     | The tldraw sketch to export. May be one or more paths to local `.tldr` files, or tldraw\.com sketch URLs. Accepts a mix of both file paths and URLs, and supports glob matching via your shell. Prints the absolute path(s) to the exported image(s) to `stdout`. _(Required.)_ | `array` |
+| Positional Argument | Description                                                                                                                                                                                                                                                                    | Type    |
+| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
+| `files-or-urls`     | The tldraw sketch to export. May be one or more paths to local `.tldr` files, or tldraw.com sketch URLs. Accepts a mix of both file paths and URLs, and supports glob matching via your shell. Prints the absolute path(s) to the exported image(s) to `stdout`. _(Required.)_ | `array` |
 
 | Option                  | Description                                                                                                                                                                                                                                                          | Type                     | Default                                   |
 | ----------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ----------------------------------------- |
@@ -159,7 +159,7 @@ tldraw export <files-or-urls..>
 
 ##### Subcommand: `tldraw open`
 
-Open a tldraw `.tldr` file or tldraw\.com URL in your default browser with either the official tldraw\.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw\.com. This process does not exit until the browser is closed. Warning: Passing a local .tldr file without the `--local` option will upload and share the sketch on tldraw\.com.
+Open a tldraw `.tldr` file or tldraw.com URL in your default browser with either the official tldraw.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw.com. This process does not exit until the browser is closed. Warning: Passing a local .tldr file without the `--local` option will upload and share the sketch on tldraw.com.
 
 Usage:
 
@@ -167,13 +167,13 @@ Usage:
 tldraw open [files-or-urls..]
 ```
 
-| Positional Argument | Description                                                                                                                                                                                | Type    |
-| ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------- |
-| `files-or-urls`     | The `.tldr` file(s) or tldraw\.com sketch URL(s) to open. Omit the argument to open a blank sketch. Supports glob matching via your shell. Prints the URL of the local server to `stdout`. | `array` |
+| Positional Argument | Description                                                                                                                                                                               | Type    |
+| ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------- |
+| `files-or-urls`     | The `.tldr` file(s) or tldraw.com sketch URL(s) to open. Omit the argument to open a blank sketch. Supports glob matching via your shell. Prints the URL of the local server to `stdout`. | `array` |
 
 | Option              | Description                                                                                                                     | Type      | Default |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------- | --------- | ------- |
-| `--local`<br>`-l`   | Open the file or URL in a local instance of tldraw, instead of tldraw\.com.                                                     | `boolean` | `false` |
+| `--local`<br>`-l`   | Open the file or URL in a local instance of tldraw, instead of tldraw.com.                                                      | `boolean` | `false` |
 | `--verbose`         | Enable verbose logging. All verbose logs and prefixed with their log level and are printed to `stderr` for ease of redirection. | `boolean` | `false` |
 | `--help`<br>`-h`    | Show help                                                                                                                       | `boolean` |         |
 | `--version`<br>`-v` | Show version number                                                                                                             | `boolean` |         |
@@ -192,23 +192,23 @@ tldraw export your-drawing.tldr
 
 The file will retain its original name, e.g. `your-drawing.svg`
 
-##### Basic tldraw\.com image download
+##### Basic tldraw.com image download
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_JsxJk8dag6QsrqExukis4
 ```
 
-The tldraw\.com URL's id (e.g. `v2_c_JsxJk8dag6QsrqExukis4`) will be used for the file name.
+The tldraw.com URL's id (e.g. `v2_c_JsxJk8dag6QsrqExukis4`) will be used for the file name.
 
-This is approximately equivalent to clicking the tldraw\.com "☰ → Edit → Export As → SVG" menu item.
+This is approximately equivalent to clicking the tldraw.com "☰ → Edit → Export As → SVG" menu item.
 
-##### Export a remote tldraw\.com image to a local .tldr file
+##### Export a remote tldraw.com image to a local .tldr file
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_JsxJk8dag6QsrqExukis4 --format tldr
 ```
 
-This is approximately equivalent to clicking the tldraw\.com "☰ → File → Save a copy" menu item.
+This is approximately equivalent to clicking the tldraw.com "☰ → File → Save a copy" menu item.
 
 Note that using `--format tldr` with a _file path_ instead of a _URL_ will still send the file through the pipeline, but it's effectively a no-op. (Except perhaps in rare edge cases where tldraw performs a file format version migration).
 
@@ -218,7 +218,7 @@ Note that using `--format tldr` with a _file path_ instead of a _URL_ will still
 tldraw export your-drawing.tldr --format png
 ```
 
-This is approximately equivalent to clicking the tldraw\.com "☰ → Edit → Export As → PNG" menu item.
+This is approximately equivalent to clicking the tldraw.com "☰ → Edit → Export As → PNG" menu item.
 
 ##### Export with a transparent background
 
@@ -226,7 +226,7 @@ This is approximately equivalent to clicking the tldraw\.com "☰ → Edit → E
 tldraw export your-drawing.tldr --transparent --format png
 ```
 
-This is approximately equivalent to checking the tldraw\.com "☰ → Edit → Export As → ☐ Transparent" menu item.
+This is approximately equivalent to checking the tldraw.com "☰ → Edit → Export As → ☐ Transparent" menu item.
 
 ##### Export to a specific destination
 
@@ -244,7 +244,7 @@ tldraw export your-drawing.tldr --output ~/Desktop --name not-your-drawing
 
 Exports to `~/Desktop/not-your-drawing.svg`
 
-##### Export all frames from a tldraw\.com URL
+##### Export all frames from a tldraw.com URL
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_FI5RYWbdpAtjsy4OIKrKw --frames
@@ -260,31 +260,31 @@ The frame name will be slugified.
 
 It's possible in tldraw to give multiple frames in a single sketch the same name. In these cases, the frame ID is used in addition to the name to ensure unique output file names.
 
-##### Export a specific frame from a tldraw\.com URL
+##### Export a specific frame from a tldraw.com URL
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_FI5RYWbdpAtjsy4OIKrKw --frames "Frame 3"
 ```
 
-##### Export multiple frames from a tldraw\.com URL
+##### Export multiple frames from a tldraw.com URL
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_FI5RYWbdpAtjsy4OIKrKw --frames "Frame 1" "Frame 3"
 ```
 
-##### Export a specific page by name from a tldraw\.com URL
+##### Export a specific page by name from a tldraw.com URL
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_L_RFQ3mJA_BWHejdH2hlD --pages "Page 3"
 ```
 
-##### Export a specific page by index from a tldraw\.com URL
+##### Export a specific page by index from a tldraw.com URL
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_L_RFQ3mJA_BWHejdH2hlD --pages 0 2
 ```
 
-##### Export each page as its own SVG from a tldraw\.com URL
+##### Export each page as its own SVG from a tldraw.com URL
 
 ```sh
 tldraw export https://www.tldraw.com/s/v2_c_L_RFQ3mJA_BWHejdH2hlD --pages
@@ -296,7 +296,7 @@ tldraw export https://www.tldraw.com/s/v2_c_L_RFQ3mJA_BWHejdH2hlD --pages
 tldraw export https://www.tldraw.com/s/v2_c_FI5RYWbdpAtjsy4OIKrKw --print
 ```
 
-##### Open a tldraw\.com URL
+##### Open a tldraw.com URL
 
 ```sh
 tldraw open https://www.tldraw.com/s/v2_c_FI5RYWbdpAtjsy4OIKrKw
@@ -395,7 +395,7 @@ await tldrawToImage('https://www.tldraw.com/s/v2_c_JsxJk8dag6QsrqExukis4')
 Mirrors the `tldraw open` CLI command.
 
 > [!IMPORTANT]
-> Due to recent tldraw\.com requirements to login before sharing a sketch, opening a _local_ .tldr file with the `location: 'remote'` option is no longer supported.
+> Due to recent tldraw.com requirements to login before sharing a sketch, opening a _local_ .tldr file with the `location: 'remote'` option is no longer supported.
 
 ```tsx
 async function tldrawOpen(
@@ -427,7 +427,7 @@ const { browserExitPromise } = await tldrawOpen('./sketch.tldr', {
 await browserExitPromise
 ```
 
-While opening the file remotely on tldraw\.com is more casual:
+While opening the file remotely on tldraw.com is more casual:
 
 ```ts
 import { tldrawOpen } from '@kitschpatrol/tldraw-cli'
@@ -576,9 +576,9 @@ I'm consciously releasing this tool under the `@kitschpatrol` namespace on NPM t
 
 [Issues](https://github.com/kitschpatrol/tldraw-cli/issues) are welcome and appreciated.
 
-Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs (especially AI-generated ones) are unlikely to be merged.
+Please open an issue to discuss changes before submitting a pull request. Unsolicited PRs are unlikely to be merged.
 
-This repository uses [@kitschpatrol/shared-config](https://github.com/kitschpatrol/shared-config) (via its `ksc` CLI) for linting and formatting, plus [MDAT](https://github.com/kitschpatrol/mdat) for readme placeholder expansion.
+This repository uses [ksc](https://github.com/kitschpatrol/shared-config) to handle linting and formatting with the usual tools, plus [mdat](https://github.com/kitschpatrol/mdat) for readme placeholder expansion, and [chagent](https://github.com/kitschpatrol/chagent) to maintain the [changelog](changelog.md).
 
 ## License
 
