@@ -4,7 +4,7 @@
 import { nanoid } from 'nanoid'
 import { mkdirSync, rmSync } from 'node:fs'
 import path from 'node:path'
-import { expect, it } from 'vitest'
+import { expect, it, vi } from 'vitest'
 import { tldrawToImage } from '../dist/lib'
 import { expectFileToBeStructurallyValid } from './utilities/file'
 
@@ -142,6 +142,18 @@ it('should export schema 2 sketches to tldr', async () => {
 
 	expect(savedImageFileName).toBe(path.join(process.cwd(), 'v2_c_85CiFqkLgUaiwmed4kIa_.tldr'))
 	expectFileToBeStructurallyValid(savedImageFileName, 'tldr')
+
+	if (cleanUp) {
+		rmSync(savedImageFileName)
+	}
+})
+
+it('should not log errors from third-party trackers on tldraw.com', async () => {
+	const spyError = vi.spyOn(console, 'error').mockReturnValue()
+	spyError.mockClear()
+	const [savedImageFileName] = await tldrawToImage(tldrawTestUrl)
+	expect(spyError).not.toHaveBeenCalled()
+	spyError.mockRestore()
 
 	if (cleanUp) {
 		rmSync(savedImageFileName)
