@@ -1,6 +1,6 @@
 {
 	"name": "@kitschpatrol/tldraw-cli",
-	"version": "6.1.1",
+	"version": "6.1.2",
 	"description": "CLI tool and TypeScript library for exporting tldraw sketches to PNG or SVG images.",
 	"keywords": [
 		"tldraw",

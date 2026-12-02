@@ -7,6 +7,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 (Node.js support requirements have sometimes increased in minor or patch releases.)
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [6.1.2] - 2026-12-01
+
+### Changed
+
+- Update bundled tldraw to 5.6.2 to read sketches saved with newer shape schemas and write those schemas in `.tldr` exports.
+- Accept app-link URLs in the bundled editor and clear shape links with blocked URL schemes such as `smb:` and `steam:` during sketch migration.
+
+### Fixed
+
+- Suppress browser console errors from the Common Room tracker when exporting sketches from tldraw.com.
+
+### Security
+
+- Raise the minimum versions of `hono` to 4.13.23 and `@hono/node-server` to 2.1.11 to address published security advisories in the local editor server's dependencies.
+
+### Documentation
+
+- Remove unnecessary escaping from tldraw.com references in the README's generated CLI help and examples.
+- Update the README's contribution guidance, link to the changelog, and document chagent's role in maintaining it.
+
+### Maintenance
+
+- Update Puppeteer to 25.19 with a newer Chrome Headless Shell, upgrade `plur` to 7, and refresh the Node.js type definitions.
+- Add a historical changelog, generate new entries with chagent during version bumps, and refresh the GitHub release-notes action and Homebrew publishing tooling.
+- Update pnpm to 12.25.1 and refresh GitHub Actions for CI, repository metadata synchronization, and automated dependency updates.
+- Refresh build, test, and lint tooling, including Vite, tsdown, Vitest, and `@blazediff/vitest`, and migrate SVG parsing to Cheerio's `xml` option.
+- Add a regression test for unwanted browser console errors during tldraw.com exports.
+
 ## [6.1.1] - 2026-11-01
 
 ### Documentation
@@ -182,13 +212,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Maintenance
 
-- Update bundled tldraw to 4.2.3, refresh runtime/development dependencies, and update tests for tldraw\.com changes.
+- Update bundled tldraw to 4.2.3, refresh runtime/development dependencies, and update tests for tldraw.com changes.
 
 ## [5.0.7] - 2025-12-15
 
 ### Maintenance
 
-- Refresh Puppeteer, Hono, React, and build dependencies and update tests for current tldraw\.com output.
+- Refresh Puppeteer, Hono, React, and build dependencies and update tests for current tldraw.com output.
 
 ## [5.0.6] - 2025-12-06
 
@@ -367,7 +397,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 
-- **Breaking:** Remove `tldrawToShareUrl` and opening local files remotely because sharing on tldraw\.com now requires login.
+- **Breaking:** Remove `tldrawToShareUrl` and opening local files remotely because sharing on tldraw.com now requires login.
 
 ### Fixed
 
@@ -390,7 +420,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Documentation
 
-- Explain the compatibility limitations of commands that depend on the live tldraw\.com website.
+- Explain the compatibility limitations of commands that depend on the live tldraw.com website.
 
 ### Maintenance
 
@@ -412,7 +442,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Update the tldraw 3.7 canary to maintain round-trip interoperability with tldraw\.com.
+- Update the tldraw 3.7 canary to maintain round-trip interoperability with tldraw.com.
 
 ### Maintenance
 
@@ -422,7 +452,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Restore round-trip interoperability with tldraw\.com using a tldraw 3.7 canary.
+- Restore round-trip interoperability with tldraw.com using a tldraw 3.7 canary.
 
 ### Maintenance
 
@@ -576,7 +606,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Restore tldraw\.com compatibility with a tldraw 2.3 canary and the updated sketch-serialization API.
+- Restore tldraw.com compatibility with a tldraw 2.3 canary and the updated sketch-serialization API.
 
 ### Maintenance
 
@@ -613,7 +643,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Expose `tldrawOpen`, `TldrawOpenOptions`, and `TldrawOpenResult`, returning the opened URL and a browser-exit promise.
-- Expose `tldrawToShareUrl` to obtain a tldraw\.com share URL from a local file or existing sketch URL.
+- Expose `tldrawToShareUrl` to obtain a tldraw.com share URL from a local file or existing sketch URL.
 
 ### Documentation
 
@@ -632,7 +662,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Embed the release version explicitly so `--version` reports the correct package version.
-- Restore exports of current tldraw\.com files with a newer tldraw 2.2 canary.
+- Restore exports of current tldraw.com files with a newer tldraw 2.2 canary.
 
 ### Maintenance
 
@@ -658,7 +688,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Restore compatibility with newer tldraw\.com files by using a tldraw 2.1 canary.
+- Restore compatibility with newer tldraw.com files by using a tldraw 2.1 canary.
 
 ### Maintenance
 
@@ -794,7 +824,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
-- Restore remote exports and sharing after tldraw\.com removed menu-button test IDs.
+- Restore remote exports and sharing after tldraw.com removed menu-button test IDs.
 
 ### Maintenance
 
@@ -810,7 +840,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Breaking:** Remove the API `verbose` option in favor of `log.verbose`.
 - **Breaking:** Rename CLI `--dark-mode` and API `darkMode` to `--dark` and `dark`.
-- **Breaking:** Make `open` use tldraw\.com by default, including uploading local sketches; use `--local` to retain the local editor.
+- **Breaking:** Make `open` use tldraw.com by default, including uploading local sketches; use `--local` to retain the local editor.
 
 ### Fixed
 
@@ -1031,7 +1061,7 @@ No notable changes.
 
 ### Added
 
-- Accept tldraw\.com sketch URLs in the CLI and Node.js API for direct SVG or PNG export.
+- Accept tldraw.com sketch URLs in the CLI and Node.js API for direct SVG or PNG export.
 
 ### Changed
 
@@ -1191,3 +1221,4 @@ No notable changes.
 [6.0.4]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.0.3...v6.0.4
 [6.1.0]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.0.4...v6.1.0
 [6.1.1]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.0...v6.1.1
+[6.1.2]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.1...v6.1.2
