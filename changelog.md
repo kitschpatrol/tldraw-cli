@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [Unreleased]
+
+### Fixed
+
+- Correct the transliteration of some Unicode page and frame names in export filenames and selectors. For example, a frame named `BÜRO` now exports with the suffix `-buero` (previously `-b-ue-ro`) and can be selected with `--frames buero`.
+
 ## [6.1.2] - 2026-12-01
 
 ### Changed
@@ -1222,3 +1228,4 @@ No notable changes.
 [6.1.0]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.0.4...v6.1.0
 [6.1.1]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.0...v6.1.1
 [6.1.2]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.1...v6.1.2
+[Unreleased]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.2...HEAD
