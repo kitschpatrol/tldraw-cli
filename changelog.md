@@ -9,11 +9,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
-## [Unreleased]
+## [6.1.3] - 2026-12-03
+
+### Changed
+
+- Update the bundled tldraw editor and its assets to 5.7.0 for opening and exporting local sketches.
 
 ### Fixed
 
 - Correct the transliteration of some Unicode page and frame names in export filenames and selectors. For example, a frame named `BÜRO` now exports with the suffix `-buero` (previously `-b-ue-ro`) and can be selected with `--frames buero`.
+
+### Documentation
+
+- Document brewpub's role in publishing the Homebrew formula in the README's contribution guidance.
+
+### Maintenance
+
+- Update Puppeteer to 26.0.0 for headless exports.
+- Update pnpm to 12.26.0 and allow it to install tsdown's bundled agent skills.
+- Refresh Vite, its React plugin, Rolldown, tsdown, and the README help generator, and remove the direct development dependencies on `node-addon-api` and `node-gyp`.
+- Refresh the SVG and transparent PNG export snapshots and update the serializer used by `.tldr` snapshot tests.
+- Update `actions/setup-node` in CI and automated dependency updates, and refresh the GitHub release action, chagent, and brewpub.
 
 ## [6.1.2] - 2026-12-01
 
@@ -1228,4 +1244,4 @@ No notable changes.
 [6.1.0]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.0.4...v6.1.0
 [6.1.1]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.0...v6.1.1
 [6.1.2]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.1...v6.1.2
-[Unreleased]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.2...HEAD
+[6.1.3]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.2...v6.1.3
