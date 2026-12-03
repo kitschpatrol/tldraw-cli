@@ -1,14 +1,14 @@
 // Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`export options > should export local tldr file to a svg with dark true 1`] = `"14d9ef0dde8d4238ecd4ab4a81ad683ca7bd92aa41a21dff31b67b0874b79b41"`;
+exports[`export options > should export local tldr file to a svg with dark true 1`] = `"5b21f2b17e95130673bf7a99480480629bebc999606eb368a63c91ec56ce3136"`;
 
-exports[`export options > should export local tldr file to a svg with padding 0 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`export options > should export local tldr file to a svg with padding 0 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`export options > should export local tldr file to a svg with print 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`export options > should export local tldr file to a svg with print 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`export options > should export local tldr file to a svg with scale 4 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`export options > should export local tldr file to a svg with scale 4 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`export options > should export local tldr file to a svg with transparent true 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`export options > should export local tldr file to a svg with transparent true 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
 exports[`export options > should export local tldr file to a tldr with dark true 1`] = `"1bedb11ea9e3919b63df47c386add4e116c00ae5cabe6d84f8afe9121a7c0cdf"`;
 
@@ -20,88 +20,88 @@ exports[`export options > should export local tldr file to a tldr with scale 4 1
 
 exports[`export options > should export local tldr file to a tldr with transparent true 1`] = `"1bedb11ea9e3919b63df47c386add4e116c00ae5cabe6d84f8afe9121a7c0cdf"`;
 
-exports[`export options > should strip style elements from SVGs 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`export options > should strip style elements from SVGs 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`frames > should export each frame of a local tldr file individually if frames is set 1`] = `"bb1b27c8719ad8b9b7812cec08babe618a00f9769904258bb9f8f2499da01d5f"`;
+exports[`frames > should export each frame of a local tldr file individually if frames is set 1`] = `"284f604540ee2710f1a2878eb0846ed3d7421129f49548a282fd06e128250cd5"`;
 
-exports[`frames > should export each frame of a local tldr file individually if frames is set 2`] = `"b88485f9501644e0caeb31e5774eb3d1818001b125d648951f41a96967f0e00f"`;
+exports[`frames > should export each frame of a local tldr file individually if frames is set 2`] = `"28adccda29feb3e3e0c1cd90f551bae34c3847e6dc274c85183155e330095bab"`;
 
-exports[`frames > should export each frame of a local tldr file individually if frames is set 3`] = `"491466319372a8af4c2f1ac5efc7e07326edadd213ff5d4188afcb22e099013e"`;
+exports[`frames > should export each frame of a local tldr file individually if frames is set 3`] = `"7eda45e8cae7ed9989047d0faf121e0f6e631e6009d583a2fdd3e5801ac3bcbb"`;
 
-exports[`frames > should export frames by id from local tldr file 1`] = `"491466319372a8af4c2f1ac5efc7e07326edadd213ff5d4188afcb22e099013e"`;
+exports[`frames > should export frames by id from local tldr file 1`] = `"7eda45e8cae7ed9989047d0faf121e0f6e631e6009d583a2fdd3e5801ac3bcbb"`;
 
-exports[`frames > should export slugified frame name from local tldr file 1`] = `"491466319372a8af4c2f1ac5efc7e07326edadd213ff5d4188afcb22e099013e"`;
+exports[`frames > should export slugified frame name from local tldr file 1`] = `"7eda45e8cae7ed9989047d0faf121e0f6e631e6009d583a2fdd3e5801ac3bcbb"`;
 
-exports[`frames > should export specific frames by id from local tldr file even without the shape: prefix 1`] = `"491466319372a8af4c2f1ac5efc7e07326edadd213ff5d4188afcb22e099013e"`;
+exports[`frames > should export specific frames by id from local tldr file even without the shape: prefix 1`] = `"7eda45e8cae7ed9989047d0faf121e0f6e631e6009d583a2fdd3e5801ac3bcbb"`;
 
-exports[`frames > should export specific frames of a local tldr file by name 1`] = `"491466319372a8af4c2f1ac5efc7e07326edadd213ff5d4188afcb22e099013e"`;
+exports[`frames > should export specific frames of a local tldr file by name 1`] = `"7eda45e8cae7ed9989047d0faf121e0f6e631e6009d583a2fdd3e5801ac3bcbb"`;
 
-exports[`frames > should export the entire local tldr to an image if multiple frames are present and frames is not set 1`] = `"4e9959a743566a05222e63a518a0f6eb1d17afa299b1f6a3b7dfe161fa7a4b7a"`;
+exports[`frames > should export the entire local tldr to an image if multiple frames are present and frames is not set 1`] = `"9a7271bfa95731e180f2596e0c9ba4c78c4cb28ad418e1966c39899f3053e0e6"`;
 
-exports[`names and paths > should handle a rational extension in name 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`names and paths > should handle a rational extension in name 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`names and paths > should handle an irrational extension in name 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`names and paths > should handle an irrational extension in name 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`names and paths > should not slugify the name 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`names and paths > should not slugify the name 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`names and paths > should rename the export if name is set 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`names and paths > should rename the export if name is set 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`names and paths > should use name as a base for multiple exported frames 1`] = `"bb1b27c8719ad8b9b7812cec08babe618a00f9769904258bb9f8f2499da01d5f"`;
+exports[`names and paths > should use name as a base for multiple exported frames 1`] = `"284f604540ee2710f1a2878eb0846ed3d7421129f49548a282fd06e128250cd5"`;
 
-exports[`names and paths > should use name as a base for multiple exported frames 2`] = `"b88485f9501644e0caeb31e5774eb3d1818001b125d648951f41a96967f0e00f"`;
+exports[`names and paths > should use name as a base for multiple exported frames 2`] = `"28adccda29feb3e3e0c1cd90f551bae34c3847e6dc274c85183155e330095bab"`;
 
-exports[`names and paths > should use name as a base for multiple exported frames 3`] = `"491466319372a8af4c2f1ac5efc7e07326edadd213ff5d4188afcb22e099013e"`;
+exports[`names and paths > should use name as a base for multiple exported frames 3`] = `"7eda45e8cae7ed9989047d0faf121e0f6e631e6009d583a2fdd3e5801ac3bcbb"`;
 
-exports[`pages > should export a multiple specific pages of a multi-page tldr file 1`] = `"dee3ce8424c500f9084359580c19a65d1178449b9f8225be283fc73f8cfb3afd"`;
+exports[`pages > should export a multiple specific pages of a multi-page tldr file 1`] = `"3e9e68f63da90846ffd4f5f593cc14c9b5e8e3abba0f9bdd7a50fae785e6fc9e"`;
 
-exports[`pages > should export a multiple specific pages of a multi-page tldr file 2`] = `"368470d3ab2c1da4a9c4565effe9ec2f73bd8469d365b1f73d283ad4e3c9805b"`;
+exports[`pages > should export a multiple specific pages of a multi-page tldr file 2`] = `"12ef224169e2782609a519545182d76ca3a2b2b5171ec2c832e359c02f60c918"`;
 
-exports[`pages > should export a single page specified by an index of a multi-page tldr file 1`] = `"368470d3ab2c1da4a9c4565effe9ec2f73bd8469d365b1f73d283ad4e3c9805b"`;
+exports[`pages > should export a single page specified by an index of a multi-page tldr file 1`] = `"12ef224169e2782609a519545182d76ca3a2b2b5171ec2c832e359c02f60c918"`;
 
-exports[`pages > should export a specific named page of a multi-page tldr file 1`] = `"368470d3ab2c1da4a9c4565effe9ec2f73bd8469d365b1f73d283ad4e3c9805b"`;
+exports[`pages > should export a specific named page of a multi-page tldr file 1`] = `"12ef224169e2782609a519545182d76ca3a2b2b5171ec2c832e359c02f60c918"`;
 
-exports[`pages > should export a specific page id of a multi-page tldr file 1`] = `"dee3ce8424c500f9084359580c19a65d1178449b9f8225be283fc73f8cfb3afd"`;
+exports[`pages > should export a specific page id of a multi-page tldr file 1`] = `"3e9e68f63da90846ffd4f5f593cc14c9b5e8e3abba0f9bdd7a50fae785e6fc9e"`;
 
-exports[`pages > should export a specific page id with a prefix of a multi-page tldr file 1`] = `"dee3ce8424c500f9084359580c19a65d1178449b9f8225be283fc73f8cfb3afd"`;
+exports[`pages > should export a specific page id with a prefix of a multi-page tldr file 1`] = `"3e9e68f63da90846ffd4f5f593cc14c9b5e8e3abba0f9bdd7a50fae785e6fc9e"`;
 
-exports[`pages > should export all pages of a multi-page tldr file 1`] = `"a829d33d8b3c83f095c57897a04e44cba3b9668602fc8102db0a9e2330addecf"`;
+exports[`pages > should export all pages of a multi-page tldr file 1`] = `"d7164e0f7ecb23c4890b2425a04ffb8b12dc5543e87df56d2e5c26e6d9f824fa"`;
 
-exports[`pages > should export all pages of a multi-page tldr file 2`] = `"dee3ce8424c500f9084359580c19a65d1178449b9f8225be283fc73f8cfb3afd"`;
+exports[`pages > should export all pages of a multi-page tldr file 2`] = `"3e9e68f63da90846ffd4f5f593cc14c9b5e8e3abba0f9bdd7a50fae785e6fc9e"`;
 
-exports[`pages > should export all pages of a multi-page tldr file 3`] = `"368470d3ab2c1da4a9c4565effe9ec2f73bd8469d365b1f73d283ad4e3c9805b"`;
+exports[`pages > should export all pages of a multi-page tldr file 3`] = `"12ef224169e2782609a519545182d76ca3a2b2b5171ec2c832e359c02f60c918"`;
 
-exports[`pages > should export first page of a multi-page tldr file when pages is explicitly false 1`] = `"a829d33d8b3c83f095c57897a04e44cba3b9668602fc8102db0a9e2330addecf"`;
+exports[`pages > should export first page of a multi-page tldr file when pages is explicitly false 1`] = `"d7164e0f7ecb23c4890b2425a04ffb8b12dc5543e87df56d2e5c26e6d9f824fa"`;
 
-exports[`pages > should export frames from a specific page id of a multi-page tldr file 1`] = `"4daea5e178b953f0a0f6d9ba0db7cb6ea7163ae383b0583b8aabe3bbb7c66a78"`;
+exports[`pages > should export frames from a specific page id of a multi-page tldr file 1`] = `"60bdd5e37dd766eccd4ae98169c5e759d811aae8b20787470a09def36a384bfe"`;
 
-exports[`pages > should export frames from a specific page id of a multi-page tldr file 2`] = `"216c99e63f267167ca2c6eab56ec01d8a8d47d99f1b41dd2e28dc99f453ce16c"`;
+exports[`pages > should export frames from a specific page id of a multi-page tldr file 2`] = `"39d9c70bad1a7cf5bf1dbdf3eba6332934b7c7e0801e69f4e28141abcd315688"`;
 
-exports[`pages > should export multiple pages specified by index of a multi-page tldr file 1`] = `"a829d33d8b3c83f095c57897a04e44cba3b9668602fc8102db0a9e2330addecf"`;
+exports[`pages > should export multiple pages specified by index of a multi-page tldr file 1`] = `"d7164e0f7ecb23c4890b2425a04ffb8b12dc5543e87df56d2e5c26e6d9f824fa"`;
 
-exports[`pages > should export multiple pages specified by index of a multi-page tldr file 2`] = `"368470d3ab2c1da4a9c4565effe9ec2f73bd8469d365b1f73d283ad4e3c9805b"`;
+exports[`pages > should export multiple pages specified by index of a multi-page tldr file 2`] = `"12ef224169e2782609a519545182d76ca3a2b2b5171ec2c832e359c02f60c918"`;
 
-exports[`save to format > should export local tldr file to a svg 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`save to format > should export local tldr file to a svg 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
 exports[`save to format > should export local tldr file to a tldr 1`] = `"1bedb11ea9e3919b63df47c386add4e116c00ae5cabe6d84f8afe9121a7c0cdf"`;
 
-exports[`save to svg (default behavior) > should export local tldr file to an svg by default 1`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`save to svg (default behavior) > should export local tldr file to an svg by default 1`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
-exports[`save to svg (default behavior) > should export local tldr file to an svg by default 2`] = `"8c76ae74cfec14a8d9291bd3c98acd7c406484898e42dcab4e0d70737f895c3b"`;
+exports[`save to svg (default behavior) > should export local tldr file to an svg by default 2`] = `"28848fe93326bc33a4c240e107712195efc5415123100215bef48cc49e0a56ab"`;
 
-exports[`save to svg (default behavior) > should export local tldr file to an svg by default 3`] = `"ba66b8f4b60f2ef3602ccfa329d46f7c75121401ab2b71e09256a7422b748bbc"`;
+exports[`save to svg (default behavior) > should export local tldr file to an svg by default 3`] = `"181ef9d62ce86e66dd3669c75841486d27cd783e10384d408490329d17cc8dd9"`;
 
-exports[`save to svg (default behavior) > should export local tldr file to an svg by default 4`] = `"4e9959a743566a05222e63a518a0f6eb1d17afa299b1f6a3b7dfe161fa7a4b7a"`;
+exports[`save to svg (default behavior) > should export local tldr file to an svg by default 4`] = `"9a7271bfa95731e180f2596e0c9ba4c78c4cb28ad418e1966c39899f3053e0e6"`;
 
 exports[`save to svg (default behavior) > should export local tldr file to an svg by default 5`] = `"e5cab3952e3da6cde28cf57814aa0b758aa6c6c2d13efb2512e097830992229a"`;
 
 exports[`save to svg (default behavior) > should export local tldr file to an svg by default 6`] = `"6e8e332f4aad3fc3621ac7108c2321219b4a4b4de608ae3d831bbe8f73d68d2a"`;
 
-exports[`save to svg (default behavior) > should export local tldr file to an svg by default 7`] = `"a829d33d8b3c83f095c57897a04e44cba3b9668602fc8102db0a9e2330addecf"`;
+exports[`save to svg (default behavior) > should export local tldr file to an svg by default 7`] = `"d7164e0f7ecb23c4890b2425a04ffb8b12dc5543e87df56d2e5c26e6d9f824fa"`;
 
 exports[`save to svg (default behavior) > should export local tldr file to an svg by default 8`] = `"b5165c816f382f063135734599f2c94667c8a29325ec32764b3f1990d48fc86f"`;
 
-exports[`save to svg (default behavior) > should export local tldr file to an svg by default 9`] = `"1e1c32ad103739f0387695bda6c6c13c63cd575a5c6d528864766ac6aa833e84"`;
+exports[`save to svg (default behavior) > should export local tldr file to an svg by default 9`] = `"19df166ccb0496c34dfac38afef6f0e5bfc8ddb554aab545bfdfcb0bf2f640d0"`;
 
 exports[`save to svg (default behavior) > should export local tldr file to an svg by default 10`] = `"49ea1954fcd01ff9565e250cda1e13c48150013834db62bdeec48e9508593e56"`;
 
-exports[`save to svg (default behavior) > should export local tldr file to an svg by default 11`] = `"caad4d27ec05fc05e4b7d066bae2e2729fe6c2acccb4e92e09fb7eba5c546a2e"`;
+exports[`save to svg (default behavior) > should export local tldr file to an svg by default 11`] = `"bbe1bff60fc735b91036507e01eb550a5dd8c50ba54e719cebd1a1a9914b7cab"`;
