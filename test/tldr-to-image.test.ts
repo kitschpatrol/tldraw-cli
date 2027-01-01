@@ -38,7 +38,7 @@ describe('save to svg (default behavior)', () => {
 
 	beforeAll(async () => {
 		// Create temp directory
-		tempAssetPath = path.join(os.tmpdir(), `tldraw-cli-test-${Date.now().toString()}`)
+		tempAssetPath = path.join(os.tmpdir(), `tldraw-cli-test-${String(Date.now())}`)
 		await fs.mkdir(tempAssetPath, { recursive: true })
 
 		const sourceDirectory = './test/assets/valid/'

@@ -1,7 +1,6 @@
 allowBuilds:
   esbuild: true
   puppeteer: true
-  unrs-resolver: true
 peerDependencyRules:
   allowedVersions:
     # Remove once the installed version declares ESLint 10 support.
