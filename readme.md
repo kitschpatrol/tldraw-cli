@@ -117,7 +117,7 @@ tldraw <command>
 | Command  | Argument            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 | -------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `export` | `<files-or-urls..>` | Export a local tldraw ".tldr" file or a tldraw.com URL to an svg, png, or tldr file. Prints the absolute path(s) to the exported image(s) to stdout.                                                                                                                                                                                                                                                                                                                                                                                     |
-| `open`   | `[files-or-urls..]` | Open a tldraw `.tldr` file or tldraw.com URL in your default browser with either the official tldraw.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw.com. This process does not exit until the browser is closed. Warning: Passing a local .tldr file without the `--local` option will upload and share the sketch on tldraw.com. |
+| `open`   | `[files-or-urls..]` | Open a tldraw `.tldr` file or tldraw.com URL in your default browser with either the official tldraw.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw.com. This process does not exit until the browser is closed. Local `.tldr` files must be opened with the `--local` flag, since tldraw.com requires a login to share sketches. |
 
 | Option              | Description         | Type      |
 | ------------------- | ------------------- | --------- |
@@ -159,7 +159,7 @@ tldraw export <files-or-urls..>
 
 ##### Subcommand: `tldraw open`
 
-Open a tldraw `.tldr` file or tldraw.com URL in your default browser with either the official tldraw.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw.com. This process does not exit until the browser is closed. Warning: Passing a local .tldr file without the `--local` option will upload and share the sketch on tldraw.com.
+Open a tldraw `.tldr` file or tldraw.com URL in your default browser with either the official tldraw.com site or a locally-hosted instance of the editor. Call `open` without an argument to open a blank sketch. Sketches opened via URL with the `--local` flag will be temporarily copied to the local system, and will not be kept in sync with tldraw.com. This process does not exit until the browser is closed. Local `.tldr` files must be opened with the `--local` flag, since tldraw.com requires a login to share sketches.
 
 Usage:
 
@@ -308,7 +308,7 @@ The remote sketch is copied to a locally-hosted instance of tldraw, which is the
 
 The `tldraw-cli` command line functionality is also provided in module form for programmatic use in TypeScript or JavaScript Node projects.
 
-The library exports two async function, `tldrawToImage`, and `tldrawOpen`.
+The library exports two async functions, `tldrawToImage`, and `tldrawOpen`.
 
 #### `tldrawToImage`
 
@@ -319,7 +319,7 @@ It takes an options argument mirroring the arguments available via the command l
 ```ts
 type TldrawToImageFn = (
   tldrPathOrUrl: string,
-  options: {
+  options?: {
     dark?: boolean
     format?: 'png' | 'svg' | 'tldr'
     frames?: boolean | string[]
@@ -337,7 +337,7 @@ type TldrawToImageFn = (
 
 The function exports the image in the requested format and returns an array of the output image(s) or file(s).
 
-Generally, a single file is returned — but the `string[]` return type also accommodates invocations with `frame: true` where multiple images will be generated.
+Generally, a single file is returned — but the `string[]` return type also accommodates invocations with `frames: true` where multiple images will be generated.
 
 Assuming you've installed `@kitschpatrol/tldraw-cli` locally in your project, it may be used as follows:
 
@@ -411,7 +411,7 @@ async function tldrawOpen(
 
 It's important to note that the returned result includes `browserExitPromise`, which resolves when the user has completely exited the web browser used to open the tldr file or url.
 
-You _must_ await the `browserExitPromise` (or somehow keep script's process alive) if you're opening a tldr file with the \`location: 'local'\`. This prevents the local server from closing prematurely, which would interfere with any server-dependent actions in tldraw.
+You _must_ await the `browserExitPromise` (or somehow keep script's process alive) if you're opening a tldr file with `location: 'local'`. This prevents the local server from closing prematurely, which would interfere with any server-dependent actions in tldraw.
 
 Example of opening a local file:
 
@@ -427,12 +427,12 @@ const { browserExitPromise } = await tldrawOpen('./sketch.tldr', {
 await browserExitPromise
 ```
 
-While opening the file remotely on tldraw.com is more casual:
+While opening a sketch URL remotely on tldraw.com is more casual:
 
 ```ts
 import { tldrawOpen } from '@kitschpatrol/tldraw-cli'
 
-await tldrawOpen('./sketch.tldr', {
+await tldrawOpen('https://www.tldraw.com/s/v2_c_FI5RYWbdpAtjsy4OIKrKw', {
   location: 'remote',
 })
 ```
