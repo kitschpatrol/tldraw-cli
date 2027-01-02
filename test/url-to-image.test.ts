@@ -148,7 +148,7 @@ it('should export schema 2 sketches to tldr', async () => {
 	}
 })
 
-it('should not log errors from third-party trackers on tldraw.com', async () => {
+it('should not log errors from third-party trackers or missing interface icons on tldraw.com', async () => {
 	const spyError = vi.spyOn(console, 'error').mockReturnValue()
 	spyError.mockClear()
 	const [savedImageFileName] = await tldrawToImage(tldrawTestUrl)

@@ -18,6 +18,8 @@ import log from './utilities/log.js'
 const PAGE_PREFIX_REGEX = /^page:/v
 const SHAPE_PREFIX_REGEX = /^shape:/v
 const COMMON_ROOM_TRACKER_URL_REGEX = /^https:\/\/[a-z]+\.cr-relay\.com\//v
+const VECTOR_TRACKER_URL_PREFIX = 'https://cdn.vector.co/'
+const TLDRAW_UI_ICON_URL_PREFIX = 'https://www.tldraw.com/packages/assets/icons/'
 
 type TlPage = {
 	frames: TlFrame[]
@@ -274,13 +276,16 @@ export default class TldrawController {
 			switch (type) {
 				case 'error': {
 					// Manually suppress errors from tldraw.com's third-party trackers
-					// (Google Tag Manager and Common Room) and the recently-introduced
-					// negative value notifications
+					// (Google Tag Manager, Common Room, and Vector), missing tldraw.com
+					// interface icons (which never appear in exports), and the
+					// recently-introduced negative value notifications
 					const sourceUrl = message.location().url ?? ''
 					const isSuppressedError =
 						(text.endsWith('ERR_CONNECTION_REFUSED') &&
 							sourceUrl.startsWith('https://www.googletagmanager.com')) ||
 						COMMON_ROOM_TRACKER_URL_REGEX.test(sourceUrl) ||
+						sourceUrl.startsWith(VECTOR_TRACKER_URL_PREFIX) ||
+						sourceUrl.startsWith(TLDRAW_UI_ICON_URL_PREFIX) ||
 						text.startsWith('Error: <foreignObject> attribute ')
 
 					if (!isSuppressedError) {
