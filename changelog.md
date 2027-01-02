@@ -9,6 +9,30 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [6.1.4] - 2027-01-02
+
+### Fixed
+
+- Suppress browser errors from the Vector tracker and missing tldraw.com interface icons when exporting sketches from URLs.
+
+### Security
+
+- Update Hono to 5.0.7 and Puppeteer to 26.3.0 to address one security advisory in Hono and four high-severity advisories in Puppeteer's `ws` dependency.
+
+### Documentation
+
+- Correct the `tldraw open` help and README to explain that local `.tldr` files require `--local` because tldraw.com requires a login to share sketches. Update the remote `tldrawOpen` example to use a sketch URL.
+- Correct the README's `tldrawToImage` signature to show that `options` is optional and use `frames: true` in the explanation of multiple image exports.
+
+### Maintenance
+
+- Update `@hono/node-server` to 2.2.0, `yargs` to 18.2.1, and `@types/node` to 22.20.8.
+- Update the bundled editor's Inter font assets to `@fontsource/inter` 6 and refresh Vite, its React plugin, Rolldown, tsdown, and tsx.
+- Update pnpm to 12.31.0, migrate the ESLint 10 compatibility exception to a peer dependency override, and remove `unrs-resolver` from the build allowlist.
+- Refresh the shared lint configuration, README help generator, image comparison and `.tldr` snapshot test dependencies, and remove the explicit changelog exclusions from ESLint and CSpell.
+- Use `git merge-base --is-ancestor` to verify that release tags are on the default branch before creating GitHub releases.
+- Update chagent, brewpub, and the GitHub Actions for release notes, repository metadata, and automated dependency updates.
+
 ## [6.1.3] - 2026-12-03
 
 ### Changed
@@ -1245,3 +1269,4 @@ No notable changes.
 [6.1.1]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.0...v6.1.1
 [6.1.2]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.1...v6.1.2
 [6.1.3]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.2...v6.1.3
+[6.1.4]: https://github.com/kitschpatrol/tldraw-cli/compare/v6.1.3...v6.1.4
